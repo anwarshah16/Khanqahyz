@@ -1,16 +1,27 @@
-<<<<<<< HEAD
-# React + Vite
+# Khanqah Yaseen Zai website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A website in Urdu and English for Khanqah Yaseen Zai, a spiritual training center in Panyala, D.I. Khan, Pakistan. It opens in Urdu, and visitors can switch to English.
 
-Currently, two official plugins are available:
+## Pages
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Home:** welcome, the nasheens of the khanqah, regular gatherings and a few photos
+- **About:** introduction and objectives
+- **Lineage:** the family tree (Shajrah-e-Nasab) and the spiritual lineage (Shajrah-e-Tasawuf)
+- **Publications:** books that open on the page
+- **Galleries:** photos and videos
+- **Contact:** address and map. The contact form does not send messages yet.
 
-## Expanding the ESLint configuration
+## Built with
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Khanqahyz
->>>>>>> 8f8c51cb65105c76b27b2d888602926573a98b4a
+React 19, Vite, Tailwind CSS, React Router and Framer Motion.
+
+## Run it
+
+You need Node.js 20 or newer.
+
+```bash
+git clone https://github.com/anwarshah16/Khanqahyz.git
+cd Khanqahyz
+npm ci
+npm run dev
+```
